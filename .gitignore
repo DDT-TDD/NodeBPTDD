@@ -1,0 +1,20 @@
+# Node.js
+node_modules/
+dist/
+dist-electron/
+.env
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea/
+.vscode/
+*.bak
+
+# Vite
+src/vite-env.d.ts
+index.html.br
+index.html.gz
+dist/
+release/
